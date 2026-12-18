@@ -77,7 +77,7 @@ int libfmapi_error_sprint(
  */
 int libfmapi_error_backtrace_fprint(
      libfmapi_error_t *error,
-      FILE *stream )
+     FILE *stream )
 {
 	int print_count = 0;
 
