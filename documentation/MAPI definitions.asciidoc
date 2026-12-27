@@ -726,7 +726,7 @@ Seen: "automatic-action/MDN-sent-automatically"
 (PR_IPM_RETURN_REQUESTED) | Return report requested +
 Contains TRUE if this message should be returned with a report.
 | 0x0c03 | 0x0102 (Binary data) | PidTagMessageToken +
-(PR_MESSAGE_TOKEN) | Message ASN.1 secutiry token
+(PR_MESSAGE_TOKEN) | Message ASN.1 security token
 | 0x0c04 | 0x0003 (Integer 32-bit signed) | PR_NDR_REASON_CODE | [yellow-background]*Unknown*
 | 0x0c05 | 0x0003 (Integer 32-bit signed) | PR_NDR_DIAG_CODE | [yellow-background]*Unknown*
 | 0x0c06 | 0x000b (Boolean) | PR_NON_RECEIPT_NOTIFICATION_REQUESTED | [yellow-background]*Unknown (Non receipt notification requested)*
@@ -786,7 +786,7 @@ Contains the message sender's e-mail address.
 |===
 | Item type | Value type | Identifier | Description
 | 0x0e00 | 0x0014 (Integer 64-bit signed) | PidTagCurrentVersion +
-(PR_CURRENT_VERSION) | Message store verion +
+(PR_CURRENT_VERSION) | Message store version +
 Contain the current version of a message store.
 | 0x0e01 | 0x000b (Boolean) | PidTagDeleteAfterSubmit +
 (PR_DELETE_AFTER_SUBMIT) | Delete after submit +
@@ -891,7 +891,7 @@ A number associated with an item in a message store.
 | 0x0e27 | 0x0102 (Binary data) | PidTagSecurityDescriptor +
 (PR_NT_SECURITY_DESCRIPTOR, ptagNTSD) | Permissions (NT security descriptor) +
 Holds the NT security descriptors of the users or groups that can access the folder. +
-See section: <<security_desciptor_structure,The security descriptor structure>>
+See section: <<security_descriptor_structure,The security descriptor structure>>
 | 0x0e28 | 0x001e (ASCII string) +
 0x001f (Unicode string) | PR_PRIMARY_SEND_ACCT +
 (PROP_ACCT_SEND_STAMP) | Primary send account identifier +
@@ -1615,7 +1615,7 @@ Contains a 7-bit ASCII representation of a messaging user's name.
 (PR_SURNAME) | Surname (or last name)
 | 0x3a12 | 0x0102 (Binary data) | PidTagOriginalEntryId +
 (PR_ORIGINAL_ENTRY_ID) | Original entry identifier +
-Contains the original entry identifier for an entry copied from an address book to a personal address book or other writeable address book. +
+Contains the original entry identifier for an entry copied from an address book to a personal address book or other writable address book. +
 See section: <<entry_identifier_structure,The entry identifier structure (ENTRYID)>> +
 | 0x3a13 | 0x001e (ASCII string) +
 0x001f (Unicode string) | PidTagOriginalDisplayName +
@@ -1623,7 +1623,7 @@ See section: <<entry_identifier_structure,The entry identifier structure (ENTRYI
 Contains the original display name for an entry copied from an address book to a personal address book or other writable address book.
 | 0x3a14 | 0x0102 (Binary data) | PidTagOriginalSearchKey +
 (PR_ORIGINAL_SEARCH_KEY) | Original search key +
-Contains the original search key for an entry copied from an address book to a personal address book or other writeable address book.
+Contains the original search key for an entry copied from an address book to a personal address book or other writable address book.
 | 0x3a15 | 0x001e (ASCII string) +
 0x001f (Unicode string) | PidTagPostalAddress +
 (PR_POSTAL_ADDRESS) | Default Postal Address
@@ -1874,7 +1874,7 @@ See section: <<encoding_preference_flag_definitions,Encoding preference flag def
 | 0x3d21 | 0x0102 (Binary data) | ptagAdminNTSD +
 (PR_ADMIN_SECURITY_DESCRIPTOR) | Administrator permissions (NT security descriptor) +
 Holds the NT security descriptors of the Administrative users or groups that can access the folder. +
-See section: <<security_desciptor_structure,The security descriptor structure>>
+See section: <<security_descriptor_structure,The security descriptor structure>>
 |===
 
 === Status object properties (0x3e00 – 0x3fff)
@@ -5230,7 +5230,7 @@ The priority definitions are used by the following properties:
 
 === [[sensitivity_definitions]]Sensitivity definitions
 
-The sensitivitiy definitions are used by the following properties:
+The sensitivity definitions are used by the following properties:
 
 * 0x002e (PidTagOriginalSensitivity)
 * 0x0036 (PidTagSensitivity)
@@ -5830,7 +5830,7 @@ The icon display type definitions are used by the following properties:
 
 * 0x3905 (PidTagDisplayTypeEx)
 
-The following are conveniance macro's for the extended icon display type definitions.
+The following are convenience macro's for the extended icon display type definitions.
 
 [cols="1,1,5",options="header"]
 |===
@@ -6771,7 +6771,7 @@ The Embedded object information reference record consists of 8 bytes:
 | 4 | 4 | | The object size
 |===
 
-=== [[security_desciptor_structure]]The security descriptor structure
+=== [[security_descriptor_structure]]The security descriptor structure
 
 The entry type should be of value type 0x0102 (Binary data)
 

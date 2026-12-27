@@ -1,5 +1,5 @@
 /*
- * Sevice provider functions
+ * Service provider functions
  *
  * Copyright (C) 2009-2026, Joachim Metz <joachim.metz@gmail.com>
  *

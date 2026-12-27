@@ -552,7 +552,7 @@ int libfmapi_debug_print_persist_data_block(
 	byte_stream_copy_to_uint16_little_endian(
 	 value_data,
 	 block_type );
-/* TODO print block type decription */
+/* TODO print block type description */
 	libcnotify_printf(
 	 "\tType:\t\t\t\t0x%04" PRIx16 "\n",
 	 block_type );
@@ -1136,7 +1136,7 @@ int libfmapi_debug_print_value(
 					          error );
 #endif
 				}
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -1248,7 +1248,7 @@ int libfmapi_debug_print_value(
 						  error );
 #endif
 				}
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -1296,7 +1296,7 @@ int libfmapi_debug_print_value(
 					  error );
 #endif
 
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -1340,7 +1340,7 @@ int libfmapi_debug_print_value(
 				          error );
 #endif
 
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -2606,7 +2606,7 @@ int libfmapi_debug_print_integer_32bit_value(
 
 		case 0x3600:
 			libcnotify_printf(
-			 "Containter flags\t: 0x%08" PRIx32 "\n",
+			 "Container flags\t: 0x%08" PRIx32 "\n",
 			 value_32bit );
 
 			if( ( value_32bit & 0x000000001 ) != 0 )
@@ -4422,7 +4422,7 @@ int libfmapi_debug_print_binary_data_value(
 					  &value_string_size,
 					  error );
 #endif
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -4466,7 +4466,7 @@ int libfmapi_debug_print_binary_data_value(
 				          error );
 #endif
 
-				/* TODO error tollerance required ? */
+				/* TODO error tolerance required ? */
 				if( result != 1 )
 				{
 					libcerror_error_set(
@@ -5042,7 +5042,7 @@ int libfmapi_debug_print_binary_data_value(
 			          error );
 #endif
 
-			/* TODO error tollerance required ? */
+			/* TODO error tolerance required ? */
 			if( result != 1 )
 			{
 				libcerror_error_set(
@@ -5086,7 +5086,7 @@ int libfmapi_debug_print_binary_data_value(
 			          error );
 #endif
 
-			/* TODO error tollerance required ? */
+			/* TODO error tolerance required ? */
 			if( result != 1 )
 			{
 				libcerror_error_set(
@@ -5654,7 +5654,7 @@ int libfmapi_debug_print_element_multi_value(
 		{
 			unsupported_data = 1;
 		}
-		/* Check if first idendifier offset makes sense
+		/* Check if first identifier offset makes sense
 		 */
 		else if( last_value_32bit >= value_data_size )
 		{

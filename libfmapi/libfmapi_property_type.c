@@ -119,8 +119,8 @@ libfmapi_property_type_t libfmapi_message_envelope_property_types[ ] = {
 	{ 0x0057, 0x000b, "PidTagMessageToMe",						"My address in To field" },
 	{ 0x0058, 0x000b, "PidTagMessageCcMe",						"My address in CC field" },
 	{ 0x0059, 0x000b, "PidTagMessageRecipientMe",					"Message addressed to me" },
-	{ 0x005a, 0x001e, "PidTagOriginalSenderName",					"Orginal sender name" },
-	{ 0x005b, 0x0102, "PidTagOriginalSenderEntryId",				"Orginal sender entry identifier" },
+	{ 0x005a, 0x001e, "PidTagOriginalSenderName",					"Original sender name" },
+	{ 0x005b, 0x0102, "PidTagOriginalSenderEntryId",				"Original sender entry identifier" },
 	{ 0x005c, 0x0102, "PidTagOriginalSenderSearchKey",				"Original sender search key" },
 	{ 0x005d, 0x001e, "PidTagOriginalSentRepresentingName",				"Original sent representing name" },
 	{ 0x005e, 0x0102, "PidTagOriginalSentRepresentingEntryId",			"Original sent representing entry identifier" },
@@ -160,7 +160,7 @@ libfmapi_property_type_t libfmapi_recipient_property_types[ ] = {
 	{ 0x0c00, 0x0102, "PR_CONTENT_INTEGRITY_CHECK",					"" },
 	{ 0x0c01, 0x0003, "PR_EXPLICIT_CONVERSION",					"" },
 	{ 0x0c02, 0x000b, "PidTagIpmReturnRequested",					"Return report requested" },
-	{ 0x0c03, 0x0102, "PidTagMessageToken",						"Message ASN.1 secutiry token" },
+	{ 0x0c03, 0x0102, "PidTagMessageToken",						"Message ASN.1 security token" },
 	{ 0x0c04, 0x0003, "PR_NDR_REASON_CODE",						"" },
 	{ 0x0c05, 0x0003, "PR_NDR_DIAG_CODE",						"" },
 	{ 0x0c06, 0x000b, "PR_NON_RECEIPT_NOTIFICATION_REQUESTED",			"Non receipt notification requested" },
@@ -196,7 +196,7 @@ libfmapi_property_type_t libfmapi_recipient_property_types[ ] = {
 /* The non-transmittable message property type (0x0e00 - 0x0fff)
  */
 libfmapi_property_type_t libfmapi_non_transmittable_message_property_types[ ] = {
-	{ 0x0e00, 0x0014, "PidTagCurrentVersion",					"Message store verion" },
+	{ 0x0e00, 0x0014, "PidTagCurrentVersion",					"Message store version" },
 	{ 0x0e01, 0x000b, "PidTagDeleteAfterSubmit",					"Delete after submit" },
 	{ 0x0e02, 0x001e, "PidTagDisplayBcc",						"Display BCC" },
 	{ 0x0e03, 0x001e, "PidTagDisplayCc",						"Display CC" },
@@ -575,7 +575,7 @@ libfmapi_property_type_t libfmapi_messaging_user_property_types[ ] = {
 
 	{ 0x3a40, 0x000b, "PidTagSendRichInfo",						"Can receive rich text (RTF, OLE)" },
 	{ 0x3a41, 0x0040, "PidTagWeddingAnniversary",					"Wedding anniversary" },
-	{ 0x3a42, 0x0040, "PidTagBirthday",						"Brithday" },
+	{ 0x3a42, 0x0040, "PidTagBirthday",						"Birthday" },
 	{ 0x3a43, 0x001e, "PidTagHobbies",						"Hobbies" },
 	{ 0x3a44, 0x001e, "PidTagMiddleName",						"Middle name(s)" },
 	{ 0x3a45, 0x001e, "PidTagDisplayNamePrefix",					"Display name prefix" },
