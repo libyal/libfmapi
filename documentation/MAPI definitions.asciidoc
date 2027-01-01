@@ -3069,6 +3069,8 @@ contains XML data
 The actual meaning of these item types can be overwritten by the
 name-to-id map.
 
+// typos:disable
+
 [cols="1,1,1,5",options="header"]
 |===
 | Item type | Value type | Identifier | Description
@@ -3980,6 +3982,8 @@ See section: <<entry_identifier_structure,The entry identifier structure (ENTRYI
 | 0xfffe | 0x001e (ASCII string) +
 0x001f (Unicode string) | PR_EMS_AB_SERVER | [yellow-background]*Unknown*
 |===
+
+// typos:enable
 
 === Special error value (0xffff)
 
@@ -7901,6 +7905,8 @@ b0 84 41 80
 
 MAPI identifiers
 
+// typos:disable
+
 ....
 14 00 48 67
 14 00 88 3f
@@ -7926,6 +7932,8 @@ b0 84 36 10 02 01 12 10 14 00 4b 67 02 00 f2 65
 03 00 61 0e 0b 00 62 0e 03 00 08 0e 02 01 b9 67
 02 01 ba 67 02 01 bd 67 02 01 be 67
 ....
+
+// typos:enable
 
 === PR_CONTENTS_SYNCHRONIZER
 

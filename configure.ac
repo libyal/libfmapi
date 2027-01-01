@@ -2,7 +2,7 @@ AC_PREREQ([2.71])
 
 AC_INIT(
   [libfmapi],
-  [20261225],
+  [20270101],
   [https://github.com/libyal/libfmapi/issues])
 
 AC_CONFIG_SRCDIR(

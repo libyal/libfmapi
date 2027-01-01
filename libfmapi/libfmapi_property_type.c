@@ -1,7 +1,7 @@
 /*
  * Property type functions
  *
- * Copyright (C) 2009-2026, Joachim Metz <joachim.metz@gmail.com>
+ * Copyright (C) 2009-2027, Joachim Metz <joachim.metz@gmail.com>
  *
  * Refer to AUTHORS for acknowledgements.
  *
@@ -1204,6 +1204,8 @@ libfmapi_property_type_t libfmapi_custom_message_non_transmittable_property_type
 
 	{ (uint32_t) -1, (uint32_t) -1, "_UNKNOWN_", "Unknown" } };
 
+/* typos:disable */
+
 /* The custom named property type (0x8000 - 0xffff)
  */
 libfmapi_property_type_t libfmapi_custom_named_property_types[ ] = {
@@ -1791,6 +1793,8 @@ libfmapi_property_type_t libfmapi_custom_named_property_types[ ] = {
 	{ 0xfffe, 0x001e, "PR_EMS_AB_SERVER",						"" },
 
 	{ (uint32_t) -1, (uint32_t) -1, "_UNKNOWN_", "Unknown" } };
+
+/* typos:enable */
 
 /* The calendar long property types
  * Class identifier: 6ed8da90-450b-101b-98da-00aa003f1305 (PSETID_Meeting)
